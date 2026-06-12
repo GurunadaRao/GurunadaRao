@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0f3460,100:1a1a2e&height=180&section=header&text=Gurunadh%20Rao%20Reddy&fontSize=56&fontColor=ffffff&fontAlignY=45&desc=Full%20Stack%20%C2%B7%20AI%20Agents%20%C2%B7%20LangGraph%20%C2%B7%20DevOps&descSize=17&descColor=4db8ff&descAlignY=64&stroke=4db8ff&strokeWidth=1" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0f3460,100:1a1a2e&height=180&section=header&text=Gurunada%20Rao%20Reddy&fontSize=56&fontColor=ffffff&fontAlignY=45&desc=Full%20Stack%20%C2%B7%20AI%20Agents%20%C2%B7%20LangGraph%20%C2%B7%20DevOps&descSize=17&descColor=4db8ff&descAlignY=64&stroke=4db8ff&strokeWidth=1" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=800&color=4DB8FF&center=true&vCenter=true&width=560&lines=%E2%9D%AF+Full+Stack+Engineer+%7C+React+%C2%B7+Next.js+%C2%B7+Node.js;%E2%9D%AF+AI+Agent+Engineer+%7C+LangGraph+%C2%B7+LangChain+%C2%B7+RAG;%E2%9D%AF+Web+Dev+Lead+%40+GDG+On+Campus+VITB;%E2%9D%AF+250%2B+LeetCode+%7C+1000%2B+GitHub+Contributions;%E2%9D%AF+Building+Production-Grade+AI+Systems" alt="typing" />
 
